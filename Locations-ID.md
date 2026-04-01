@@ -43,6 +43,6 @@ The table was composed by [Hagrin Frost-Eye](https://en.uesp.net/wiki/User:Hagri
 | L9 | [Deathmatch 1](https://en.uesp.net/wiki/Battlespire:Deathmatch_level_1); PvP map |
 | MTEMPLE | [Temple of the Daedric Rites](https://en.uesp.net/wiki/Battlespire:Level_5#Point_S_-_Temple_of_the_Daedric_Rites); Interior map |
 | TAVERN | [Griesen's Inn](https://en.uesp.net/wiki/Battlespire:Level_5#Granvellusa); Interior map |
-| TAVERN2 | ? [Griesen's Inn](https://en.uesp.net/wiki/Battlespire:Level_5#Granvellusa); Interior map |
+| TAVERN2 | ? [Griesen's Inn](https://en.uesp.net/wiki/Battlespire:Level_5#Granvellusa); same as **TAVERN**, but with no sack |
 | YAGA | [Chimere's Cottage](https://en.uesp.net/wiki/Battlespire:Level_5#Point_P_-_Hartcroft); Interior map |
 
