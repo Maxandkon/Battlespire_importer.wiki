@@ -31,13 +31,13 @@ The table was composed by [Hagrin Frost-Eye](https://en.uesp.net/wiki/User:Hagri
 | L11 | [Deathmatch 3](https://en.uesp.net/wiki/Battlespire:Deathmatch_level_3); PvP map |
 | L12 | WIP of **L2** |
 | L2 | [Level 3](https://en.uesp.net/wiki/Battlespire:Level_3) |
-| L3 | ? Level 2; PvP map version of **L7** |
+| L3 | [Level 2](https://en.uesp.net/wiki/Battlespire:Level_2) |
 | L4 | [Level 4](https://en.uesp.net/wiki/Battlespire:Level_4) |
 | L4NEW | WIP of **L4** |
 | L4_OLD | WIP of **L4** |
 | L5 | [Level 5](https://en.uesp.net/wiki/Battlespire:Level_5) |
 | L6 | [Level 6](https://en.uesp.net/wiki/Battlespire:Level_6) |
-| L7 | [Level 2](https://en.uesp.net/wiki/Battlespire:Level_2) |
+| L7 | ? Level 2; PvP map version of **L3** |
 | L8 | [Level 7](https://en.uesp.net/wiki/Battlespire:Level_7) |
 | L8OLD | ? WIP of **L5** |
 | L9 | [Deathmatch 1](https://en.uesp.net/wiki/Battlespire:Deathmatch_level_1); PvP map |
